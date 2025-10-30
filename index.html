@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, shrink-to-fit=no"
+    />
+    <meta
+      name="description"
+      content="Landing page oficial de BONESCREEP - Drops, prendas exclusivas y más."
+    />
+    <meta name="author" content="Bonescreep" />
+    <title>BONESCREEP</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+
+    <!-- Bootstrap icons -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.5.0/font/bootstrap-icons.css"
+      rel="stylesheet"
+      type="text/css"
+    />
+
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css?family=Lato:300,400,700,300italic,400italic,700italic"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=UnifrakturCook:wght@700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Core theme CSS (includes Bootstrap) -->
+    <link href="css/styles.css" rel="stylesheet" />
+
+    <style>
+      /* ======== ESTILOS GENERALES ======== */
+      body {
+        background-color: #000;
+        color: #fff;
+        font-family: "Lato", sans-serif;
+        margin: 0;
+        padding: 0;
+      }
+
+      /* ======== NAVBAR ======== */
+      .navbar {
+        background-color: #000 !important;
+      }
+
+      /* Se elimina el título BONESCREEP del lado izquierdo */
+      .navbar-brand {
+        display: none;
+      }
+
+      /* ======== MASTHEAD ======== */
+      .masthead {
+        position: relative;
+        text-align: center;
+        height: 100vh;
+        overflow: hidden;
+        color: #fff;
+      }
+
+      .masthead video {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        z-index: -1;
+        filter: brightness(35%);
+      }
+
+      .masthead img {
+        max-width: 220px;
+        margin-bottom: 30px;
+        opacity: 0;
+        transform: scale(0.8);
+        animation: fadeZoomIn 1.5s ease-in-out forwards;
+      }
+
+      .masthead h1 {
+        font-family: "Old English Text MT", "UnifrakturCook", cursive;
+        font-size: 4rem;
+        font-weight: 700;
+        letter-spacing: 3px;
+        opacity: 0;
+        animation: fadeInUp 1.5s ease-in-out 0.5s forwards;
+      }
+
+      .masthead a {
+        color: #fff;
+        text-decoration: none;
+        font-size: 1.2rem;
+        opacity: 0;
+        animation: fadeInUp 1.5s ease-in-out 1s forwards;
+      }
+
+      .masthead a:hover {
+        color: #aaa;
+      }
+
+      /* ======== DROP SECTION ======== */
+      .drop-section {
+        background-color: #111;
+        text-align: center;
+        padding: 80px 20px;
+      }
+
+      .drop-section h2 {
+        font-size: 2rem;
+        margin-bottom: 40px;
+      }
+
+      .product-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 30px;
+        justify-items: center;
+      }
+
+      .product {
+        background-color: #1a1a1a;
+        border-radius: 10px;
+        overflow: hidden;
+        transform: translateY(30px);
+        opacity: 0;
+        transition: all 0.6s ease-out;
+        cursor: pointer;
+      }
+
+      .product img {
+        width: 100%;
+        height: auto;
+        transition: all 0.4s ease;
+      }
+
+      .product:hover img {
+        transform: scale(1.05);
+        filter: brightness(115%);
+      }
+
+      .product p {
+        padding: 15px;
+        font-size: 1rem;
+        transition: color 0.3s ease;
+      }
+
+      .product:hover p {
+        color: #ccc;
+      }
+
+      .product.show {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      /* ======== FOOTER ======== */
+      footer {
+        background-color: #000;
+        color: #fff;
+      }
+
+      footer a {
+        color: #fff;
+        text-decoration: none;
+      }
+
+      footer a:hover {
+        color: #aaa;
+      }
+
+      /* ======== ANIMACIONES ======== */
+      @keyframes fadeZoomIn {
+        0% {
+          opacity: 0;
+          transform: scale(0.8);
+        }
+        100% {
+          opacity: 1;
+          transform: scale(1);
+        }
+      }
+
+      @keyframes fadeInUp {
+        0% {
+          opacity: 0;
+          transform: translateY(20px);
+        }
+        100% {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- ======== NAVIGATION ======== -->
+    <nav class="navbar navbar-dark static-top">
+      <div class="container">
+        <span></span>
+        <a
+          class="btn btn-outline-light"
+          href="https://www.instagram.com/bonescreep"
+          target="_blank"
+        >
+          <i class="bi bi-instagram"></i> @bonescreep
+        </a>
+      </div>
+    </nav>
+
+    <!-- ======== MASTHEAD ======== -->
+    <header class="masthead">
+      <!-- Video de fondo -->
+      <video autoplay muted loop playsinline>
+        <source src="1000009776.mp4" type="video/mp4" />
+        Tu navegador no soporta video HTML5.
+      </video>
+
+      <div
+        class="container position-relative h-100 d-flex align-items-center justify-content-center"
+      >
+        <div class="text-center text-white">
+          <img
+            src="Picsart_24-12-11_00-47-45-418.jpg"
+            alt="Logo BONESCREEP"
+          />
+          <h1 class="mb-4">BONESCREEP</h1>
+          <a href="https://www.instagram.com/bonescreep" target="_blank"
+            >@bonescreep</a
+          >
+        </div>
+      </div>
+    </header>
+
+    <!-- ======== DROP SECTION ======== -->
+    <section class="drop-section">
+      <div class="container">
+        <h2>DROP - NUEVAS PRENDAS</h2>
+        <div class="product-grid">
+          <div class="product">
+            <img
+              src="Picsart_25-10-07_14-14-10-930.jpg"
+              alt="Bermuda baggy custom"
+            />
+            <p>Bermuda baggy custom</p>
+          </div>
+          <div class="product">
+            <img
+              src="Picsart_25-10-07_14-22-50-206.jpg"
+              alt="Camisa custom cuadrillé"
+            />
+            <p>Camisa custom cuadrillé</p>
+          </div>
+          <div class="product">
+            <img src="faltante.jpg" alt="Bermuda baggy custom" />
+            <p>Bermuda baggy custom</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======== FOOTER ======== -->
+    <footer class="footer py-4">
+      <div class="container text-center">
+        <p class="mb-0">© 2025 BONESCREEP — Todos los derechos reservados.</p>
+      </div>
+    </footer>
+
+    <!-- ======== BOOTSTRAP CORE JS ======== -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- ======== ANIMACIONES JS ======== -->
+    <script>
+      const products = document.querySelectorAll(".product");
+
+      const showOnScroll = () => {
+        const triggerBottom = window.innerHeight * 0.9;
+        products.forEach((product) => {
+          const boxTop = product.getBoundingClientRect().top;
+          if (boxTop < triggerBottom) {
+            product.classList.add("show");
+          }
+        });
+      };
+
+      window.addEventListener("scroll", showOnScroll);
+      showOnScroll();
+    </script>
+  </body>
+</html>
